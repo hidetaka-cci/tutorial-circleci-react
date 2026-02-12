@@ -21,7 +21,7 @@ export class PerfectNumberRule implements Rule {
     return sum === n
   }
 
-  handle(_n: number): string {
+  handle(): string {
     return '完全数'
   }
 }

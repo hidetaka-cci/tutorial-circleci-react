@@ -19,7 +19,7 @@ export class PrimeRule implements Rule {
     return true
   }
 
-  handle(_n: number): string {
+  handle(): string {
     return '素数'
   }
 }
